@@ -1,7 +1,8 @@
-# Linux-basico
-Documentación y prácticas de Implantación de Sistemas Operativos (ISO).
+# 🐧 Linux-basico
 
+Documentación y prácticas de **Implantación de Sistemas Operativos (ISO)**.
 
+---
 
 ## 👋 Bienvenido/a a mi repositorio
 
@@ -13,11 +14,11 @@ El objetivo es documentar de forma organizada los conocimientos adquiridos sobre
 
 | Apartado | Descripción |
 |---|---|
-| 🖥️ Introducción | Conceptos fundamentales de los sistemas operativos |
-| 🐧 Linux | Comandos, directorios, usuarios y permisos |
-| 📦 Máquinas virtuales | Virtualización y gestión de máquinas |
-| 🔧 Debian | Instalación y configuración |
-| 📝 Prácticas | Actividades y ejercicios realizados |
+| 🖥️ [01. Introducción](01-introduccion/introduccion.md) | Conceptos fundamentales de los sistemas operativos. |
+| 🐧 [02. Linux](02-linux/comandos-basicos.md) | Manual de referencia con comandos, opciones y ejemplos prácticos de GNU/Linux. |
+| 📦 Máquinas virtuales | Virtualización y gestión de máquinas. |
+| 🔧 Debian | Instalación y configuración del sistema. |
+| 📝 Prácticas | Actividades y ejercicios realizados durante el curso. |
 
 ## 🎯 Objetivos
 
@@ -36,9 +37,22 @@ El objetivo es documentar de forma organizada los conocimientos adquiridos sobre
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-## 📁 Organización
+## 📁 Organización del repositorio
 
-El repositorio está dividido en diferentes apartados para facilitar la consulta de los apuntes, procedimientos y prácticas.
+```text
+Linux-basico/
+│
+├── README.md
+├── LICENSE
+│
+├── 01-introduccion/
+│   └── introduccion.md
+│
+├── 02-linux/
+│   └── comandos-basicos.md
+│
+└── img/
+```
 
 ## 👩‍💻 Autora
 
