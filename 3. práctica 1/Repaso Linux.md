@@ -53,14 +53,7 @@ Otra opción para cambiar el nombre del equipo:
 hostnamectl set-hostname TuNombre
 ```
 
-### Capturas de pantalla
 
-- Instalación de Debian.
-- Configuración de usuarios y particiones.
-- Instalación del servidor SSH.
-- Comprobación del nombre del equipo.
-
----
 
 ## 2. Acceso remoto
 
