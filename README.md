@@ -37,22 +37,7 @@ El objetivo es documentar de forma organizada los conocimientos adquiridos sobre
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-## 📁 Organización del repositorio
 
-```text
-Linux-basico/
-│
-├── README.md
-├── LICENSE
-│
-├── 01-introduccion/
-│   └── introduccion.md
-│
-├── 02-linux/
-│   └── comandos-basicos.md
-│
-└── img/
-```
 
 ## 👩‍💻 Autora
 
