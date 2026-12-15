@@ -52,7 +52,7 @@ Otra opción para cambiar el nombre del equipo:
 ```bash
 hostnamectl set-hostname TuNombre
 ```
-![img linux](img/imagen1.png)
+![img linux](img/imagen1.jpg)
 
 
 ## 2. Acceso remoto
