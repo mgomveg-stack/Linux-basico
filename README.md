@@ -16,9 +16,6 @@ El objetivo es documentar de forma organizada los conocimientos adquiridos sobre
 |---|---|
 | 🖥️ [01. Introducción](01-introduccion/introduccion.md) | Conceptos fundamentales de los sistemas operativos. |
 | 🐧 [02. Linux](02-linux/comandos-basicos.md) | Manual de referencia con comandos, opciones y ejemplos prácticos de GNU/Linux. |
-| 📦 Máquinas virtuales | Virtualización y gestión de máquinas. |
-| 🔧 Debian | Instalación y configuración del sistema. |
-| 📝 Prácticas | Actividades y ejercicios realizados durante el curso. |
 
 ## 🎯 Objetivos
 
