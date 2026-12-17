@@ -1,9 +1,4 @@
 # Linux básico
-## Portafolio académico · Implantación de Sistemas Operativos (ISO)
-
-Repositorio de trabajo que reúne apuntes, actividades y prácticas relacionadas con la administración de sistemas GNU/Linux. Su finalidad es organizar la documentación técnica desarrollada durante el módulo, facilitar su consulta y mantener un registro estructurado de los contenidos estudiados.
-
----
 
 ## Presentación
 
@@ -38,27 +33,8 @@ La documentación se organiza progresivamente: comienza con conceptos introducto
   <img src="https://img.shields.io/badge/GitHub-control%20de%20versiones-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-## Criterios de organización y documentación
-
-- Cada práctica dispone de su propio documento y apartado.
-- Los enlaces de este índice permiten acceder directamente a los materiales.
-- Las capturas de la Práctica 1 se almacenan en la carpeta `img` de dicha práctica y se referencian desde su documentación.
-- Los comandos incluidos como ejemplos deben distinguirse de aquellos que se hayan ejecutado realmente.
-- La Práctica 2 se identifica expresamente como una ampliación teórica; no representa una instalación ni una ejecución práctica de Rocky Linux.
-
-## Alcance académico
-
-Este repositorio tiene carácter formativo y documenta contenidos del módulo de **Implantación de Sistemas Operativos (ISO)**. Las explicaciones y ejemplos se presentan con fines educativos. Cuando una actividad no cuenta con evidencias de ejecución, se indica en su documento para diferenciar la explicación teórica del trabajo realizado en un sistema.
-
----
-
 ## Autora
 
 **María Jesús Gómez Vega**  
 Estudiante del ciclo formativo de Administración de Sistemas Informáticos en Red (ASIR).
 
----
-
-<p align="center">
-  <em>Portafolio académico · Aprendizaje, documentación y administración de sistemas GNU/Linux</em>
-</p>
