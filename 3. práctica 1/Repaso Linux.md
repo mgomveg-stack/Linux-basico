@@ -1,9 +1,5 @@
 # Práctica 1 – Administración básica de Linux
 
-Documentación de la práctica de Administración Básica de Linux realizada sobre Debian. Esta documentación sigue el orden de los **10 apartados del enunciado**. Las capturas se enlazan desde la carpeta `img` que actualmente está en la raíz del repositorio, por eso las rutas comienzan por `../img/`.
-
-> **Nota sobre las evidencias:** se incluyen las capturas disponibles. Cuando una actividad del enunciado no tiene una captura que la demuestre claramente, se indica como pendiente de acreditar; no se da por realizada sin evidencia.
-
 ## Índice
 
 1. [Instalación de Debian](#1-instalación-de-debian)
