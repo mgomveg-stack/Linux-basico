@@ -1,7 +1,5 @@
 # Práctica 2: Ampliación – Estudio de Rocky Linux: instalación de paquetes
 
-> **Tipo de documentación:** trabajo teórico. No se ha instalado Rocky Linux ni se han ejecutado los comandos de este documento. Los comandos aparecen como ejemplos para explicar cómo se administrarían los paquetes en un sistema Rocky Linux.
-
 ## Índice
 
 1. [Introducción a Rocky Linux](#1-introducción-a-rocky-linux)
